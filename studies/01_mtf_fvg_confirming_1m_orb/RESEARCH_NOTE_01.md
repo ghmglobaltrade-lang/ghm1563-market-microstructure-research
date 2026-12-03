@@ -4,7 +4,7 @@
 **Date:** December 2026  
 **Assets Tested:** Nasdaq 100 (`USTEC`), Gold (`XAUUSD`), Bitcoin (`BTCUSD`)  
 **Total Sample Size:** **150,000 real 1-minute OHLC bars** (`1,324` confirmed 15-minute Fair Value Gaps)  
-**Live Terminal Video Companion:** [English Walkthrough](https://www.youtube.com/watch?v=uaBIldUKTKg) · [Russian Walkthrough](https://www.youtube.com/watch?v=7qd1hCdovrg)
+**Live Terminal Video Companion:** [English Walkthrough](https://www.youtube.com/watch?v=XBmbU0XVVvM) ([Part 2 Follow-Up](https://www.youtube.com/shorts/CQeBkQIxoM4)) · [Russian Walkthrough](https://www.youtube.com/watch?v=7qd1hCdovrg) ([Часть 2](https://www.youtube.com/shorts/vV227HHyD7s))
 
 ---
 
