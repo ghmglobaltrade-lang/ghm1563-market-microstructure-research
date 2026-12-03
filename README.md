@@ -1,7 +1,7 @@
 # GHM 1563 TH — Quantitative Market Microstructure & Trading Systems Research
 
 **Founder & Independent Researcher:** Gagik Mkoyan (Yerevan, Armenia)  
-**Research Platform:** [ghm1563th.com](https://ghm1563th.com) · **YouTube Lab:** [@GHM1563_TH_Terminal](https://www.youtube.com/@GHM1563_TH_Terminal)  
+**Research Platform:** [ghm1563th.com](https://ghm1563th.com) · **YouTube (EN):** [@GHM1563_TH](https://www.youtube.com/@GHM1563_TH) · **YouTube (RU):** [@GHM1563_TH_Terminal](https://www.youtube.com/@GHM1563_TH_Terminal)  
 **Institutional / R&D / Sponsorship Contact (Written EN / RU / HY):** `support@ghm1563th.com`
 
 ---
@@ -36,9 +36,9 @@ Most retail trading content promotes black-box arrows, cherry-picked screenshots
 - Layering a causal **Developing 1H FVG** on top pushes 60-minute survival to **80.5%–82.8%** and lifts directional excursion asymmetry (`MFE / MAE`) to **1.25×–1.39×** across all three markets.
 - **Honest Execution Warning:** Blindly chasing the 1-minute ORB breakout with a tight `1.0×ATR` market order yields negative expectancy (`PF 0.75–0.88`) because **63.8%–70.4%** of 15M FVGs retest the gap within 60 minutes. The Confirming-Candle ORB is therefore validated as a **Structural Regime & Invalidation Filter**, not a blind market-chase trigger.
 
-▶ **Watch the Live Terminal Walkthrough:**
-- English: [How to Verify 15M FVG Strength? Final 1-Min ORB Zone & 3-Candle Boxes (USTEC)](https://www.youtube.com/watch?v=uaBIldUKTKg)
-- Russian: [Как проверить силу 15M FVG? Секрет последней 1M свечи (ORB) и 3-свечные боксы](https://www.youtube.com/watch?v=7qd1hCdovrg)
+▶ **Watch the Live Terminal Walkthrough & Real-Time Follow-Up:**
+- English (Full Part 1): [Multi-TF FVG Mechanics, 3-Candle Boxes & Final 1-Min ORB Strength Zone (USTEC)](https://www.youtube.com/watch?v=XBmbU0XVVvM) · [Live Follow-Up (+282 pts Continuation)](https://www.youtube.com/shorts/CQeBkQIxoM4)
+- Russian (Full Part 1): [Как проверить силу 15M FVG? Секрет последней 1M свечи (ORB) и 3-свечные боксы](https://www.youtube.com/watch?v=7qd1hCdovrg) · [Живое продолжение (+282 пункта)](https://www.youtube.com/shorts/vV227HHyD7s)
 
 ---
 
